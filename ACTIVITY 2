@@ -1,0 +1,11 @@
+name = str("Juner Catap Tulan Jr.")
+weight = int("45")                  
+pounds = float("99.5")              
+mode = "true" == "true"
+
+
+
+print(name)
+print(weight)
+print(pounds)
+print(mode)
