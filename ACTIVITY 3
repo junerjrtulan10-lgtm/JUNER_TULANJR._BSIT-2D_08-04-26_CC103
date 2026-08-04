@@ -1,0 +1,22 @@
+class Comparator:
+    
+    def __init__(self):   
+        self.num1 = 47
+        self.num2 = 100
+        self.num3 = 12
+
+    def compare_input(self, user_num):
+        if user_num == self.num1:
+            print(f"{self.num1} is the middle number.")  
+        elif user_num == self.num2:
+            print(f"{self.num2} is the biggest number.")  
+        else:
+            print(f"{user_num} is not the biggest number.")
+
+comparator = Comparator()
+
+try:
+    user_input = int(input("Enter any number: "))  
+    comparator.compare_input(user_input)
+except ValueError:
+    print("Please enter a valid integer.")
