@@ -1,0 +1,6 @@
+name = "Juner Catap Tulan Jr."
+age = 18
+add = "San Basilio, Sta. Rita, Pampanga"
+fav_color = "Blue"
+
+print(f"I am {name} currently {age}, I live in {add} and my favourite color is {fav_color}.")
